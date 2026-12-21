@@ -1,0 +1,251 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+}
+
+nav {
+    border: solid 1px black;
+    display: flex;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: #fbf8f4;
+
+    ul {
+        flex: 1;
+        display: flex;
+        list-style: none;
+        gap: 25px;
+
+        a {
+            text-decoration: none;
+            color: #1c1c1c;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            padding-bottom: 6px;
+            transition: all 0.3s ease-in-out;
+
+            &:hover {
+                color: #c8321e;
+                border-bottom: 2px solid #c8321e;
+            }
+        }
+    }
+
+    div p {
+        color: #c8321e;
+        font-size: 30px;
+        font-weight: 900;
+        letter-spacing: -0.5px;
+    }
+
+    .subscribe {
+        flex: 1;
+        display: flex;
+        justify-content: flex-end;
+
+        button {
+            background-color: #c8321e;
+            color: white;
+            border: none;
+            padding: 12px 26px;
+            border-radius: 25px;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+
+            &:hover {
+                background-color: #a82817;
+            }
+        }
+    }
+}
+
+.hero {
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.75) 25%, rgba(0, 0, 0, 0.2)),
+        url("https://images.unsplash.com/photo-1662805525084-79fd48e09e0b?auto=format&fit=crop&w=1800&q=75&h=1000");
+    background-size: cover;
+    background-position: center;
+    min-height: 560px;
+    padding: 70px 60px;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 560px;
+}
+
+.badge {
+    display: inline-block;
+    background-color: #c8321e;
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 20px;
+    transform: rotate(-3deg);
+    margin-bottom: 22px;
+}
+
+.hero-content h1 {
+    font-size: 68px;
+    font-weight: 900;
+    line-height: 1.05;
+    letter-spacing: -1.5px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.5;
+    color: #e5e5e5;
+    margin-bottom: 32px;
+}
+
+.search-box {
+    display: flex;
+    background-color: white;
+    padding: 6px;
+    border-radius: 40px;
+    max-width: 480px;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 12px 20px;
+    font-size: 15px;
+    border-radius: 40px;
+}
+
+.search-box button {
+    background-color: #c8321e;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background-color: #a82817;
+}
+
+.popular {
+    font-size: 14px;
+    color: #cccccc;
+    display: flex;
+    gap: 12px;
+}
+
+.popular a {
+    color: white;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+/* Recipe Card */
+
+.recipe-card {
+    position: absolute;
+    right: 40px;
+    bottom: 130px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background-color: #f4f4f4;
+    color: #141414;
+    padding: 12px 22px 12px 12px;
+    border-radius: 26px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    max-width: 420px;
+}
+
+.recipe-card img {
+    width: 96px;
+    height: 96px;
+    object-fit: cover;
+    border-radius: 18px;
+    flex-shrink: 0;
+}
+
+.recipe-label {
+    display: block;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #c8321e;
+    margin-bottom: 4px;
+}
+
+.recipe-info h2 {
+    font-size: 20px;
+    line-height: 1.15;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.recipe-meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #666666;
+    font-weight: 600;
+}
+
+
+.carts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding: 40px 60px;
+}
+
+.carts > h1 {
+    flex: 0 0 100%;
+    font-size: 36px;
+    font-weight: 800;
+    color: #141414;
+    margin-bottom: 8px;
+}
+
+.carts > div {
+    flex: 1 1 0;
+    min-width: 220px;
+}
+
+.carts img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+    margin-bottom: 14px;
+}
+
+.carts > div p:first-of-type {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: #c8321e;
+    margin-bottom: 6px;
+}
+
+.carts > div p:last-of-type {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.25;
+    color: #1c1c1c;
+}
